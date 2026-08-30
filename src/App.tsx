@@ -1,11 +1,11 @@
 import { useState } from "react";
-import Register from './Register';
+import Signup from './Signup';
 
 function App() {
-  const [showRegister, setShowRegister] = useState(false);
+  const [showSignup, setShowSignup] = useState(false);
   
-  if (showRegister) {
-    return <Register />;
+  if (showSignup) {
+    return <Signup />;
   }
   return (
     <main className="min-h-screen bg-gray-100 flex items-center justify-center p-6">
@@ -51,24 +51,24 @@ function App() {
 
           <p className="mt-3 text-lg text-gray-300">
             A collaborative space for innovation, creativity and 
-          <span className="block">growth.</span>
+            <span className="block">growth.</span>
           </p>
         </div>
       </div>  
     </section>
 
         {/* Right side with login form */}
-        <section className="w-1/2 flex items-center justify-center p-12">
+        <section className="w-full lg:w-1/2 flex items-center justify-center p-12">
           <div className="w-full max-w-md">
-          <h2 className="text-3xl font-bold">
+          <h2 className="text-3xl sm:text-4xl font-bold leading-tight text-gray-900">
             Welcome<br />to<br />Hebron Startup Lab!
           </h2>
 
-          <p className="mt-3 text-base text-gray-500">
+          <p className="mt-3 text-base sm:text-lg text-gray-500">
             Log in to your HSL account.
           </p>
 
-          <form className="mt-8">
+          <form className="mt-8 sm:mt-8">
             <div>
               <label htmlFor="email" className="block text-sm font-medium text-gray-700">
                 Email
@@ -77,7 +77,7 @@ function App() {
               <input
                 type="email"
                 id="email"
-                className="mt-2 w-full rounded-xl border border-gray-300 px-4 py-3 rounded-xl shadow-sm focus:ring-2 focus:ring-gray-200"
+                className="mt-2 w-full rounded-xl border border-gray-300 px-4 py-3 text-sm sm:text-base rounded-xl shadow-sm focus:ring-2 focus:ring-gray-200"
                 placeholder="you@example.com"
               />
             </div>
@@ -111,7 +111,7 @@ function App() {
  
           <p className="mt-6 text-center text-sm text-gray-500">
             Don't have an account?{' '}
-            <button type="button" className="font-semibold text-black hover:underline" onClick={() => setShowRegister(true)}>
+            <button type="button" className="font-semibold text-black hover:underline" onClick={() => setShowSignup(true)}>
               Sign up
             </button>
           </p>
